@@ -7,7 +7,7 @@ AI generators now propose crystals much faster than anyone checks them with phys
 open record of what happens when you do check: most candidates that look stable to a machine-learned model turn
 out to be known compounds, or less stable than their real competitors, once the competitors are taken seriously.
 
-Built 2026-11-28. Rebuilt nightly while the pipeline runs. Mirrors: [Hugging Face](https://huggingface.co/datasets/zer0contextlost/crystal-lab-data);
+Built 2026-11-29. Rebuilt nightly while the pipeline runs. Mirrors: [Hugging Face](https://huggingface.co/datasets/zer0contextlost/crystal-lab-data);
 raw Quantum ESPRESSO calculations parsed and searchable on [NOMAD](https://nomad-lab.eu/prod/v1/gui/search/entries?upload_id=kNO0ljjeTyK0l_lX9522Ww) (snapshot of 2026-11-01), plus the #1856 SrCaCdP2 phonon runs ([upload of 2026-11-06](https://nomad-lab.eu/prod/v1/gui/search/entries?upload_id=VJuk3Rs9RjKGtpU7TdSF3g))
 and all #2571 BaCdGePd2 runs ([upload of 2026-11-10](https://nomad-lab.eu/prod/v1/gui/search/entries?upload_id=7-krAnoRQlyS_2i0FVfjIw)).
 
@@ -44,9 +44,9 @@ METHODS.md §3 and §7, and in the `prior_reports` column of `dft_results.csv`.
 
 | | count |
 |---|---|
-| Structures generated | 6391 |
-| Kept as "discoveries" (stable by ML, and the composition is not reported in any database or paper we check) | 1095 |
-| ML hull check finished | 1072 |
+| Structures generated | 6426 |
+| Kept as "discoveries" (stable by ML, and the composition is not reported in any database or paper we check) | 1110 |
+| ML hull check finished | 1095 |
 | ML hull check at or below 0 eV/atom | 2 |
 | DFT jobs (passes / fails / still running or queued) | 20 (9 / 4 / 7) |
 
@@ -59,16 +59,16 @@ New rows need a few nights of hull checks before their numbers mean much.
 
 | prompt mode | skipped as already known | structures | new | ML hull checked | median e_hull (eV/atom) | within 0.05 | DFT passes |
 |---|---|---|---|---|---|---|---|
-| random formula (before 11-01) | 0 | 3713 | 696 | 680 | 0.395 | 1 | 0 |
+| random formula (before 11-01) | 0 | 3713 | 696 | 688 | 0.393 | 1 | 0 |
 | surprise (before 11-01) | 0 | 1681 | 101 | 99 | 0.109 | 18 | 7 |
-| substitution | 575 | 630 | 202 | 198 | 0.216 | 9 | 0 |
-| random | 277 | 184 | 63 | 62 | 0.289 | 2 | 0 |
-| surprise | 481 | 98 | 33 | 33 | 0.125 | 5 | 2 |
-| control | 0 | 75 | 0 | 0 | - | 0 | 0 |
+| substitution | 592 | 652 | 212 | 210 | 0.216 | 10 | 0 |
+| random | 291 | 191 | 66 | 63 | 0.289 | 2 | 0 |
+| surprise | 513 | 101 | 35 | 35 | 0.095 | 5 | 2 |
+| control | 0 | 78 | 0 | 0 | - | 0 | 0 |
 | human | 0 | 10 | 0 | 0 | - | 0 | 0 |
 
-ML verdicts: unstable 2280, rock solid 1676, plausible 1407, borderline 822, falls apart 206.
-Novelty at generation time: skipped 3308, new composition 1095, known 1002, known composition 981, rediscovered 5.
+ML verdicts: unstable 2289, rock solid 1691, plausible 1415, borderline 823, falls apart 208.
+Novelty at generation time: skipped 3320, new composition 1110, known 1004, known composition 987, rediscovered 5.
 
 ### Files
 - `structures.jsonl.gz`: one JSON object per structure: formula, space group, CIF, how the prompt was chosen
