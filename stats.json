@@ -1,19 +1,19 @@
 {
- "built": "2026-12-02",
- "structures": 6507,
- "catalogued": 1133,
+ "built": "2026-12-03",
+ "structures": 6530,
+ "catalogued": 1144,
  "ml_verdicts": {
-  "borderline": 831,
-  "falls apart": 213,
-  "plausible": 1431,
-  "rock solid": 1717,
-  "unstable": 2315
+  "borderline": 832,
+  "falls apart": 214,
+  "plausible": 1437,
+  "rock solid": 1727,
+  "unstable": 2320
  },
  "novelty": {
-  "skipped": 3359,
-  "known": 1006,
-  "new composition": 1133,
-  "known composition": 1004,
+  "skipped": 3366,
+  "known": 1007,
+  "new composition": 1144,
+  "known composition": 1008,
   "rediscovered": 5
  },
  "ml_hull_done": 1119,
@@ -50,34 +50,34 @@
    "within_0_05": 1
   },
   "surprise": {
-   "structures": 106,
-   "new": 37,
+   "structures": 107,
+   "new": 38,
    "dft_pass": 2,
-   "known_skipped": 570,
+   "known_skipped": 600,
    "hull_checked": 37,
    "median_e_hull": 0.09,
    "within_0_05": 5
   },
   "random": {
-   "structures": 207,
-   "new": 71,
+   "structures": 213,
+   "new": 75,
    "dft_pass": 0,
-   "known_skipped": 313,
+   "known_skipped": 349,
    "hull_checked": 68,
    "median_e_hull": 0.297,
    "within_0_05": 2
   },
   "substitution": {
-   "structures": 708,
-   "new": 228,
+   "structures": 723,
+   "new": 234,
    "dft_pass": 0,
-   "known_skipped": 655,
+   "known_skipped": 687,
    "hull_checked": 225,
    "median_e_hull": 0.216,
    "within_0_05": 10
   },
   "control": {
-   "structures": 82,
+   "structures": 83,
    "new": 0,
    "dft_pass": 0,
    "known_skipped": 0,
