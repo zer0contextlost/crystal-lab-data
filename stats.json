@@ -1,22 +1,22 @@
 {
- "built": "2026-12-05",
- "structures": 6576,
- "catalogued": 1163,
+ "built": "2026-12-06",
+ "structures": 6597,
+ "catalogued": 1168,
  "ml_verdicts": {
-  "borderline": 834,
+  "borderline": 837,
   "falls apart": 215,
-  "plausible": 1447,
-  "rock solid": 1744,
-  "unstable": 2336
+  "plausible": 1450,
+  "rock solid": 1751,
+  "unstable": 2344
  },
  "novelty": {
-  "skipped": 3385,
-  "known": 1009,
-  "new composition": 1163,
-  "known composition": 1014,
+  "skipped": 3396,
+  "known": 1010,
+  "new composition": 1168,
+  "known composition": 1018,
   "rediscovered": 5
  },
- "ml_hull_done": 1151,
+ "ml_hull_done": 1157,
  "ml_hull_at_or_below_0": 2,
  "dft_jobs": 20,
  "dft_pass": 9,
@@ -27,8 +27,8 @@
    "new": 101,
    "dft_pass": 7,
    "known_skipped": 0,
-   "hull_checked": 99,
-   "median_e_hull": 0.109,
+   "hull_checked": 100,
+   "median_e_hull": 0.112,
    "within_0_05": 18
   },
   "human": {
@@ -50,34 +50,34 @@
    "within_0_05": 1
   },
   "surprise": {
-   "structures": 111,
-   "new": 41,
+   "structures": 113,
+   "new": 42,
    "dft_pass": 2,
-   "known_skipped": 642,
-   "hull_checked": 41,
-   "median_e_hull": 0.095,
+   "known_skipped": 663,
+   "hull_checked": 42,
+   "median_e_hull": 0.116,
    "within_0_05": 5
   },
   "random": {
-   "structures": 226,
-   "new": 79,
+   "structures": 232,
+   "new": 80,
    "dft_pass": 0,
-   "known_skipped": 384,
-   "hull_checked": 78,
+   "known_skipped": 393,
+   "hull_checked": 80,
    "median_e_hull": 0.297,
    "within_0_05": 2
   },
   "substitution": {
-   "structures": 750,
-   "new": 246,
+   "structures": 761,
+   "new": 249,
    "dft_pass": 0,
-   "known_skipped": 742,
-   "hull_checked": 243,
-   "median_e_hull": 0.211,
+   "known_skipped": 761,
+   "hull_checked": 245,
+   "median_e_hull": 0.209,
    "within_0_05": 11
   },
   "control": {
-   "structures": 85,
+   "structures": 87,
    "new": 0,
    "dft_pass": 0,
    "known_skipped": 0,

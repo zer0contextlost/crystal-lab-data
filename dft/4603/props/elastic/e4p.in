@@ -1,0 +1,59 @@
+&CONTROL
+   calculation      = 'relax'
+   nstep            = 60
+   tstress          = .true.
+   tprnfor          = .true.
+   outdir           = '/opt/dft/jobs/4603/props/elastic/tmp'
+   prefix           = 'p'
+   disk_io          = 'low'
+   pseudo_dir       = '/opt/dft/sssp'
+/
+&SYSTEM
+   ecutwfc          = 70.0
+   ecutrho          = 560.0
+   occupations      = 'smearing'
+   degauss          = 0.01
+   smearing         = 'mv'
+   ntyp             = 4
+   nat              = 10
+   ibrav            = 0
+/
+&ELECTRONS
+   electron_maxstep = 200
+   conv_thr         = 1e-08
+   mixing_beta      = 0.3
+/
+&IONS
+/
+&CELL
+/
+&FCP
+/
+&RISM
+/
+ATOMIC_SPECIES
+Sr 87.62 Sr_pbe_v1.uspp.F.UPF
+Mg 24.305 Mg.pbe-n-kjpaw_psl.0.3.0.UPF
+Al 26.9815385 Al.pbe-n-kjpaw_psl.1.0.0.UPF
+Ga 69.723 Ga.pbe-dn-kjpaw_psl.1.0.0.UPF
+
+K_POINTS automatic
+5 5 2  0 0 0
+
+CELL_PARAMETERS angstrom
+4.61808293500000 0.00000000000000 0.02309041467500
+0.00000000000000 4.61808293500000 0.00000000000000
+0.05875044034500 0.00000000000000 11.75008806900000
+
+ATOMIC_POSITIONS angstrom
+Sr 2.3385161537 2.3090414676 5.9064824345  
+Sr 0.0000999452 0.0000000000 0.0199890418  
+Mg 2.3529755003 0.0000000000 8.7983517504  
+Mg 0.0439340327 2.3090414676 8.7868065431  
+Mg 2.3236007831 0.0000000000 2.9234083113  
+Mg 0.0145593155 2.3090414676 2.9118631040  
+Al 2.3615980189 2.3090414676 10.5228554770  
+Al 0.0231803254 0.0000000000 4.6360650707  
+Ga 2.3155113337 2.3090414676 1.3055184305  
+Ga 0.0358439115 0.0000000000 7.1687823023  
+
