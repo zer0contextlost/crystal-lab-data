@@ -1,0 +1,75 @@
+{
+ "formula": "Li4Mg2CdHg",
+ "e_hull_dft": 0.0027,
+ "electronic": {
+  "natoms": 8,
+  "magnetic": null,
+  "magnetism_note": "not tested (no Fe/Co/Ni/Mn/Cr; treated as non-magnetic)",
+  "fermi_eV": 5.6563325660127255,
+  "metal": true,
+  "pbe_gap_eV": 0.0,
+  "dos_at_EF_states_eV_atom": 0.3803,
+  "hours": 1.14
+ },
+ "elastic": {
+  "C_GPa": [
+   [
+    74.1,
+    -10.3,
+    30.2,
+    0.1,
+    -0.1,
+    0.2
+   ],
+   [
+    -10.3,
+    73.9,
+    30.0,
+    0.1,
+    -0.1,
+    0.2
+   ],
+   [
+    30.2,
+    30.0,
+    39.5,
+    0.1,
+    -0.1,
+    0.2
+   ],
+   [
+    0.1,
+    0.1,
+    0.1,
+    30.4,
+    0.0,
+    0.0
+   ],
+   [
+    -0.1,
+    -0.1,
+    -0.1,
+    0.0,
+    30.4,
+    0.0
+   ],
+   [
+    0.2,
+    0.2,
+    0.2,
+    0.0,
+    0.0,
+    -1.4
+   ]
+  ],
+  "born_stable": false,
+  "bulk_modulus_GPa": 31.8,
+  "shear_modulus_GPa": 3.1,
+  "youngs_modulus_GPa": 9.1,
+  "poisson": 0.452,
+  "pugh_B_over_G": 10.1,
+  "ductile": true,
+  "vickers_hardness_GPa_chen": 0.0,
+  "hours": 1.44
+ }
+}

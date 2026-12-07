@@ -1,22 +1,21 @@
 {
  "formula": "Li2Sc2CuSn2Rh",
- "checked_at": "2026-12-06 09:02:25",
+ "checked_at": "2026-12-07 09:04:20",
  "databases": {},
  "literature": [],
  "errors": [
-  "OQMD: HTTP 502",
   "COD: HTTPSConnectionPool(host='www.crystallography.net', port=443): Max retries exceeded with url: /cod/o"
  ],
  "unavailable": [
+  "aflow/aflow: HTTPSConnectionPool(host='aflow.org', port=443): Max retries exceeded with url: /API/optimade/v1/str",
+  "cmr/cmr: HTTPSConnectionPool(host='www.optimade.org', port=443): Max retries exceeded with url: /v1/structure",
   "mpdd/mpdd: HTTP 500",
   "nmd/nmd: HTTP 500",
-  "cmr/cmr: HTTPSConnectionPool(host='www.optimade.org', port=443): Max retries exceeded with url: /v1/structure",
-  "aflow/aflow: too many pages",
-  "mpod/mpod: HTTPConnectionPool(host='mpod_optimade.cimav.edu.mx', port=80): Max retries exceeded with url: /v1/s",
   "matterverse/matterverse: HTTPSConnectionPool(host='optimade.matterverse.ai', port=443): Read timed out. (read timeout=25)",
+  "mpod/mpod: HTTPConnectionPool(host='mpod_optimade.cimav.edu.mx', port=80): Max retries exceeded with url: /v1/s",
   "tcod/tcod: HTTPSConnectionPool(host='www.crystallography.net', port=443): Max retries exceeded with url: /tcod/"
  ],
  "spellings_searched": 120,
- "sources_checked": 28,
+ "sources_checked": 29,
  "verdict": "error"
 }
