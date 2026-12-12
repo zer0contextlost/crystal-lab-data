@@ -1,0 +1,19 @@
+{
+ "formula": "Li4CdIn15",
+ "checked_at": "2026-12-12 05:59:03",
+ "databases": {},
+ "literature": [],
+ "errors": [],
+ "unavailable": [
+  "cmr/cmr: 404 Client Error: Not Found for url: https://www.optimade.org/v1/structures?filter=elements+HAS+ALL+",
+  "mpdd/mpdd: HTTP 500",
+  "atomgpt/jarvis-dft: HTTP 530",
+  "nmd/nmd: HTTP 500",
+  "matterverse/matterverse: HTTPSConnectionPool(host='optimade.matterverse.ai', port=443): Read timed out. (read timeout=25)",
+  "mpod/mpod: HTTPConnectionPool(host='mpod_optimade.cimav.edu.mx', port=80): Max retries exceeded with url: /v1/s",
+  "aflow/aflow: too many pages"
+ ],
+ "spellings_searched": 6,
+ "sources_checked": 30,
+ "verdict": "clean"
+}

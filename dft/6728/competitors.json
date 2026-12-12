@@ -1,0 +1,24 @@
+{
+ "formula": "Li4CdIn15",
+ "nsites": 20,
+ "decomposition": [
+  {
+   "id": "agm003262969",
+   "formula": "LiCd3",
+   "frac": 0.0667,
+   "nsites": 8
+  },
+  {
+   "id": "agm011862692",
+   "formula": "In",
+   "frac": 0.5667,
+   "nsites": 7
+  },
+  {
+   "id": "agm002014925",
+   "formula": "LiIn",
+   "frac": 0.3667,
+   "nsites": 2
+  }
+ ]
+}

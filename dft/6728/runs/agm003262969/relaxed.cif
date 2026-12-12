@@ -1,0 +1,33 @@
+data_image0
+_chemical_formula_structural       Cd6Li2
+_chemical_formula_sum              "Cd6 Li2"
+_cell_length_a       6.027758525875203
+_cell_length_b       6.027729717066972
+_cell_length_c       5.298108533
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.02367971157017
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Cd  Cd1       1.0  0.16726993809233495  0.832741607983009  0.7500000000471867  1.0000
+  Cd  Cd2       1.0  0.8327300618361414  0.16725839194034234  0.25000000000943734  1.0000
+  Cd  Cd3       1.0  0.6653937763682515  0.8326768169339902  0.7500000000471867  1.0000
+  Cd  Cd4       1.0  0.33460622356022496  0.16732318298936125  0.25000000000943734  1.0000
+  Cd  Cd5       1.0  0.8326696691920089  0.6653840641263971  0.25000000000943734  1.0000
+  Cd  Cd6       1.0  0.1673303307364675  0.33461593579695437  0.7500000000471867  1.0000
+  Li  Li1       1.0  0.6666704846504998  0.3333375083432855  0.7500000000471867  1.0000
+  Li  Li2       1.0  0.33332951527797666  0.6666624915800659  0.25000000000943734  1.0000
