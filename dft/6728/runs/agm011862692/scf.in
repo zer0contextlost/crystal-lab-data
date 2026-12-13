@@ -1,0 +1,53 @@
+&CONTROL
+   calculation      = 'scf'
+   tstress          = .true.
+   tprnfor          = .true.
+   outdir           = '/opt/dft/jobs/6728/runs/agm011862692/tmp'
+   prefix           = 'scf'
+   disk_io          = 'low'
+   pseudo_dir       = '/opt/dft/sssp'
+/
+&SYSTEM
+   ecutwfc          = 50.0
+   ecutrho          = 400.0
+   occupations      = 'smearing'
+   degauss          = 0.01
+   smearing         = 'mv'
+   ntyp             = 1
+   nat              = 7
+   ibrav            = 0
+/
+&ELECTRONS
+   electron_maxstep = 200
+   conv_thr         = 1e-08
+   mixing_beta      = 0.3
+/
+&IONS
+/
+&CELL
+   press_conv_thr   = 0.5
+/
+&FCP
+/
+&RISM
+/
+ATOMIC_SPECIES
+In 114.818 In.pbe-dn-rrkjus_psl.0.2.2.UPF
+
+K_POINTS automatic
+8 8 8  0 0 0
+
+CELL_PARAMETERS angstrom
+18.89646817400000 -0.00063415400000 0.00000000000000
+-18.62451750700000 3.19435601100000 0.00000000000000
+0.00000000000000 0.00000000000000 3.18901833500000
+
+ATOMIC_POSITIONS angstrom
+In 16.2395825496 0.2255968224 0.0000000000  
+In -15.9676318830 2.9681250351 0.0000000000  
+In 0.1359753333 1.5968609287 1.5945091675  
+In 10.9574603266 0.6753914667 0.0000000000  
+In -10.6855096599 2.5183303907 0.0000000000  
+In 5.4976549098 1.1403046819 1.5945091675  
+In -5.2257042431 2.0534171754 1.5945091675  
+

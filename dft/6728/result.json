@@ -1,0 +1,14 @@
+{
+ "lab_id": 6728,
+ "formula": "Li4CdIn15",
+ "name": "Lithindite",
+ "mace_e_hull": 0.010448950858112038,
+ "finished": 1797168938.717591,
+ "vs": {
+  "LiCd3": 0.0667,
+  "In": 0.5667,
+  "LiIn": 0.3667
+ },
+ "e_hull_dft": 0.1475,
+ "status": "fail"
+}
