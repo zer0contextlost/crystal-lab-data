@@ -1,0 +1,31 @@
+data_image0
+_chemical_formula_structural       Ge2Au2La2
+_chemical_formula_sum              "Ge2 Au2 La2"
+_cell_length_a       4.533824221
+_cell_length_b       4.533824221661802
+_cell_length_c       8.081148157
+_cell_angle_alpha    90.0
+_cell_angle_beta     90.0
+_cell_angle_gamma    120.00000003165242
+
+_space_group_name_H-M_alt    "P 1"
+_space_group_IT_number       1
+
+loop_
+  _space_group_symop_operation_xyz
+  'x, y, z'
+
+loop_
+  _atom_site_type_symbol
+  _atom_site_label
+  _atom_site_symmetry_multiplicity
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  Ge  Ge1       1.0  0.6666666700219599  0.3333333299714811  0.7218995513708907  1.0000
+  Ge  Ge2       1.0  0.333333330037385  0.6666666699266445  0.2216652537360478  1.0000
+  Au  Au1       1.0  0.6666666700219599  0.3333333299714811  0.2730687798352662  1.0000
+  Au  Au2       1.0  0.333333330037385  0.6666666699266445  0.7730635652297199  1.0000
+  La  La1       1.0  0.0  0.0  0.005861181230661107  1.0000
+  La  La2       1.0  0.0  0.0  0.5059116686233031  1.0000

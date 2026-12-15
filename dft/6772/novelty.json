@@ -1,0 +1,17 @@
+{
+ "formula": "La2Ce(GeAu)4",
+ "checked_at": "2026-12-15 01:57:21",
+ "databases": {},
+ "literature": [],
+ "errors": [],
+ "unavailable": [
+  "cmr/cmr: 404 Client Error: Not Found for url: https://www.optimade.org/v1/structures?filter=elements+HAS+ALL+",
+  "mpdd/mpdd: HTTP 500",
+  "aflow/aflow: too many pages",
+  "matterverse/matterverse: HTTPSConnectionPool(host='optimade.matterverse.ai', port=443): Read timed out. (read timeout=25)",
+  "mpod/mpod: HTTPConnectionPool(host='mpod_optimade.cimav.edu.mx', port=80): Max retries exceeded with url: /v1/s"
+ ],
+ "spellings_searched": 24,
+ "sources_checked": 32,
+ "verdict": "clean"
+}

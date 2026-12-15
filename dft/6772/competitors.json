@@ -1,0 +1,24 @@
+{
+ "formula": "La2Ce(GeAu)4",
+ "nsites": 22,
+ "decomposition": [
+  {
+   "id": "agm002279282",
+   "formula": "LaGeAu",
+   "frac": 0.2727,
+   "nsites": 6
+  },
+  {
+   "id": "agm021965784",
+   "formula": "La(GeAu)2",
+   "frac": 0.4545,
+   "nsites": 10
+  },
+  {
+   "id": "agm003198918",
+   "formula": "CeGeAu",
+   "frac": 0.2727,
+   "nsites": 6
+  }
+ ]
+}

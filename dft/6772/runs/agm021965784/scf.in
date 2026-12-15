@@ -1,0 +1,58 @@
+&CONTROL
+   calculation      = 'scf'
+   tstress          = .true.
+   tprnfor          = .true.
+   outdir           = '/opt/dft/jobs/6772/runs/agm021965784/tmp'
+   prefix           = 'scf'
+   disk_io          = 'low'
+   pseudo_dir       = '/opt/dft/sssp'
+/
+&SYSTEM
+   ecutwfc          = 45.0
+   ecutrho          = 320.0
+   occupations      = 'smearing'
+   degauss          = 0.01
+   smearing         = 'mv'
+   ntyp             = 3
+   nat              = 10
+   ibrav            = 0
+/
+&ELECTRONS
+   electron_maxstep = 200
+   conv_thr         = 1e-08
+   mixing_beta      = 0.3
+/
+&IONS
+/
+&CELL
+   press_conv_thr   = 0.5
+/
+&FCP
+/
+&RISM
+/
+ATOMIC_SPECIES
+La 138.90547 La.GGA-PBE-paw-v1.0.UPF
+Ge 72.63 ge_pbe_v1.4.uspp.F.UPF
+Au 196.966569 Au_ONCV_PBE-1.0.oncvpsp.upf
+
+K_POINTS automatic
+6 6 3  0 0 0
+
+CELL_PARAMETERS angstrom
+4.52508444100000 0.00000000000000 0.00000000000000
+0.00000000000000 4.52508444100000 0.00000000000000
+0.00000000000000 0.00000000000000 10.46813259000000
+
+ATOMIC_POSITIONS angstrom
+La 2.2625422206 0.0000000000 7.8410343155  
+La 0.0000000000 2.2625422206 2.6270982748  
+Ge 2.2625422206 2.2625422206 5.2340662952  
+Ge 0.0000000000 0.0000000000 5.2340662952  
+Ge 0.0000000000 2.2625422206 9.1043230957  
+Ge 2.2625422206 0.0000000000 1.3638094947  
+Au 0.0000000000 2.2625422206 6.5764145065  
+Au 2.2625422206 0.0000000000 3.8917180839  
+Au 2.2625422206 2.2625422206 0.0000000000  
+Au 0.0000000000 0.0000000000 0.0000000000  
+

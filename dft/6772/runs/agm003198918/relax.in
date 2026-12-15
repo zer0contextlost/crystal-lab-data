@@ -1,0 +1,57 @@
+&CONTROL
+   calculation      = 'vc-relax'
+   nstep            = 150
+   tstress          = .true.
+   tprnfor          = .true.
+   outdir           = '/opt/dft/jobs/6772/runs/agm003198918/tmp'
+   prefix           = 'relax'
+   etot_conv_thr    = 1e-05
+   forc_conv_thr    = 0.001
+   disk_io          = 'low'
+   pseudo_dir       = '/opt/dft/sssp'
+/
+&SYSTEM
+   ecutwfc          = 45.0
+   ecutrho          = 320.0
+   occupations      = 'smearing'
+   degauss          = 0.01
+   smearing         = 'mv'
+   ntyp             = 3
+   nat              = 6
+   ibrav            = 0
+/
+&ELECTRONS
+   electron_maxstep = 200
+   conv_thr         = 1e-07
+   mixing_beta      = 0.3
+/
+&IONS
+/
+&CELL
+   press_conv_thr   = 0.5
+/
+&FCP
+/
+&RISM
+/
+ATOMIC_SPECIES
+Ce 140.116 Ce.GGA-PBE-paw-v1.0.UPF
+Ge 72.63 ge_pbe_v1.4.uspp.F.UPF
+Au 196.966569 Au_ONCV_PBE-1.0.oncvpsp.upf
+
+K_POINTS automatic
+5 5 2  0 0 0
+
+CELL_PARAMETERS angstrom
+4.48701542000000 0.00000000000000 0.00000000000000
+-2.24350724788500 3.88586959614768 0.00000000000000
+0.00000000000000 0.00000000000000 7.87904040000000
+
+ATOMIC_POSITIONS angstrom
+Ce 0.0000000000 0.0000000000 3.9666621547  
+Ce 0.0000000000 0.0000000000 0.0271419547  
+Ge -0.0000019354 2.5905810261 5.7148030489  
+Ge 2.2435101075 1.2952885701 1.7752828489  
+Au 2.2435101075 1.2952885701 6.1018285257  
+Au -0.0000019354 2.5905810261 2.1623083257  
+
