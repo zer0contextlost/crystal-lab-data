@@ -44,9 +44,9 @@ METHODS.md §3 and §7, and in the `prior_reports` column of `dft_results.csv`.
 
 | | count |
 |---|---|
-| Structures generated | 6814 |
+| Structures generated | 6815 |
 | Kept as "discoveries" (stable by ML, and the composition is not reported in any database or paper we check) | 1251 |
-| ML hull check finished | 1245 |
+| ML hull check finished | 1246 |
 | ML hull check at or below 0 eV/atom | 2 |
 | DFT jobs (passes / fails / still running or queued) | 22 (13 / 2 / 7) |
 
@@ -61,14 +61,14 @@ New rows need a few nights of hull checks before their numbers mean much.
 |---|---|---|---|---|---|---|---|
 | random formula (before 11-01) | 0 | 3713 | 696 | 696 | 0.393 | 1 | 1 |
 | surprise (before 11-01) | 0 | 1681 | 101 | 101 | 0.112 | 18 | 7 |
-| substitution | 948 | 867 | 289 | 286 | 0.204 | 13 | 1 |
+| substitution | 951 | 868 | 289 | 287 | 0.204 | 13 | 1 |
 | random | 492 | 291 | 101 | 101 | 0.289 | 3 | 0 |
 | surprise | 855 | 146 | 64 | 61 | 0.089 | 10 | 4 |
 | control | 0 | 106 | 0 | 0 | - | 0 | 0 |
 | human | 0 | 10 | 0 | 0 | - | 0 | 0 |
 
-ML verdicts: unstable 2400, rock solid 1820, plausible 1507, borderline 856, falls apart 231.
-Novelty at generation time: skipped 3487, new composition 1251, known composition 1054, known 1017, rediscovered 5.
+ML verdicts: unstable 2400, rock solid 1820, plausible 1507, borderline 856, falls apart 232.
+Novelty at generation time: skipped 3488, new composition 1251, known composition 1054, known 1017, rediscovered 5.
 
 ### Files
 - `structures.jsonl.gz`: one JSON object per structure: formula, space group, CIF, how the prompt was chosen

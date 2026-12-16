@@ -1,22 +1,22 @@
 {
  "built": "2026-12-16",
- "structures": 6814,
+ "structures": 6815,
  "catalogued": 1251,
  "ml_verdicts": {
   "borderline": 856,
-  "falls apart": 231,
+  "falls apart": 232,
   "plausible": 1507,
   "rock solid": 1820,
   "unstable": 2400
  },
  "novelty": {
-  "skipped": 3487,
+  "skipped": 3488,
   "known": 1017,
   "new composition": 1251,
   "known composition": 1054,
   "rediscovered": 5
  },
- "ml_hull_done": 1245,
+ "ml_hull_done": 1246,
  "ml_hull_at_or_below_0": 2,
  "dft_jobs": 22,
  "dft_pass": 13,
@@ -68,11 +68,11 @@
    "within_0_05": 3
   },
   "substitution": {
-   "structures": 867,
+   "structures": 868,
    "new": 289,
    "dft_pass": 1,
-   "known_skipped": 948,
-   "hull_checked": 286,
+   "known_skipped": 951,
+   "hull_checked": 287,
    "median_e_hull": 0.204,
    "within_0_05": 13
   },
