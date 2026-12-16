@@ -16,7 +16,7 @@
   "known composition": 1054,
   "rediscovered": 5
  },
- "ml_hull_done": 1244,
+ "ml_hull_done": 1245,
  "ml_hull_at_or_below_0": 2,
  "dft_jobs": 22,
  "dft_pass": 13,
@@ -54,9 +54,9 @@
    "new": 64,
    "dft_pass": 4,
    "known_skipped": 855,
-   "hull_checked": 60,
-   "median_e_hull": 0.09,
-   "within_0_05": 9
+   "hull_checked": 61,
+   "median_e_hull": 0.089,
+   "within_0_05": 10
   },
   "random": {
    "structures": 291,

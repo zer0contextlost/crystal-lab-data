@@ -56,6 +56,12 @@ on **Alexandria's PBE hull** (≤ 64 atoms each).
   temperature; a pass means "worth a closer look", nothing more.
 - Some jobs carry a `note` (e.g. a relaxation stopped by hand when it was clearly not going to pass, or an
   extra competitor checked afterwards). Read it before using the number.
+- **Correction, 2026-12-16.** Until this date e_hull was computed with the decomposition fractions rounded to
+  4 decimals. Total energies are about -4000 eV/atom, so that rounding moved some results by up to 0.45 eV/atom.
+  Fractions are now solved exactly from the structures, and every result was recomputed from its saved energies
+  (no DFT rerun). Changed jobs carry a `rescored` field in `dft/<id>/result.json` with the old value. Three verdicts
+  flipped from fail to pass: #1501 (0.100 -> 0.023), #5919 (0.026 -> 0.023), #6728 (0.148 -> 0.002).
+  The two very negative passes, #6209 (-0.452) and #6772 (-0.404), are really +0.011 and +0.010.
 
 ## 6. Properties (passes only)
 PBE band gap and density of states at the Fermi level; elastic tensor from ±1% strains in the six Voigt directions (ions relaxed at
