@@ -9,6 +9,12 @@
   "In": 0.5667,
   "LiIn": 0.3667
  },
- "e_hull_dft": 0.1475,
- "status": "fail"
+ "e_hull_dft": 0.0024,
+ "status": "pass",
+ "rescored": {
+  "at": 1797422148.6230927,
+  "was_status": "fail",
+  "was_e_hull_dft": 0.1475,
+  "why": "exact reaction fractions (rounded fractions bug, fixed 2026-12-16)"
+ }
 }

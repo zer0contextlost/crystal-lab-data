@@ -10,6 +10,12 @@
   "La2(Zn2Si)3": 0.3333,
   "CeSi2": 0.1818
  },
- "e_hull_dft": -0.4519,
- "status": "pass"
+ "e_hull_dft": 0.0112,
+ "status": "pass",
+ "rescored": {
+  "at": 1797422148.59228,
+  "was_status": "pass",
+  "was_e_hull_dft": -0.4519,
+  "why": "exact reaction fractions (rounded fractions bug, fixed 2026-12-16)"
+ }
 }

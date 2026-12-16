@@ -1,26 +1,26 @@
 {
- "built": "2026-12-15",
- "structures": 6795,
- "catalogued": 1242,
+ "built": "2026-12-16",
+ "structures": 6814,
+ "catalogued": 1251,
  "ml_verdicts": {
-  "borderline": 852,
+  "borderline": 856,
   "falls apart": 231,
-  "plausible": 1501,
-  "rock solid": 1814,
-  "unstable": 2397
+  "plausible": 1507,
+  "rock solid": 1820,
+  "unstable": 2400
  },
  "novelty": {
-  "skipped": 3480,
+  "skipped": 3487,
   "known": 1017,
-  "new composition": 1242,
-  "known composition": 1051,
+  "new composition": 1251,
+  "known composition": 1054,
   "rediscovered": 5
  },
- "ml_hull_done": 1241,
+ "ml_hull_done": 1244,
  "ml_hull_at_or_below_0": 2,
  "dft_jobs": 22,
- "dft_pass": 9,
- "dft_fail": 5,
+ "dft_pass": 13,
+ "dft_fail": 2,
  "by_prompt_mode": {
   "surprise (before 11-01)": {
    "structures": 1681,
@@ -43,41 +43,41 @@
   "random formula (before 11-01)": {
    "structures": 3713,
    "new": 696,
-   "dft_pass": 0,
+   "dft_pass": 1,
    "known_skipped": 0,
    "hull_checked": 696,
    "median_e_hull": 0.393,
    "within_0_05": 1
   },
   "surprise": {
-   "structures": 141,
-   "new": 59,
-   "dft_pass": 2,
-   "known_skipped": 836,
-   "hull_checked": 59,
+   "structures": 146,
+   "new": 64,
+   "dft_pass": 4,
+   "known_skipped": 855,
+   "hull_checked": 60,
    "median_e_hull": 0.09,
-   "within_0_05": 8
+   "within_0_05": 9
   },
   "random": {
-   "structures": 287,
-   "new": 100,
+   "structures": 291,
+   "new": 101,
    "dft_pass": 0,
-   "known_skipped": 478,
-   "hull_checked": 100,
+   "known_skipped": 492,
+   "hull_checked": 101,
    "median_e_hull": 0.289,
    "within_0_05": 3
   },
   "substitution": {
-   "structures": 858,
-   "new": 286,
-   "dft_pass": 0,
-   "known_skipped": 926,
-   "hull_checked": 285,
+   "structures": 867,
+   "new": 289,
+   "dft_pass": 1,
+   "known_skipped": 948,
+   "hull_checked": 286,
    "median_e_hull": 0.204,
    "within_0_05": 13
   },
   "control": {
-   "structures": 105,
+   "structures": 106,
    "new": 0,
    "dft_pass": 0,
    "known_skipped": 0,

@@ -9,6 +9,12 @@
   "CeMgCd": 0.1667,
   "LaMgTl": 0.3333
  },
- "e_hull_dft": -0.0058,
- "status": "pass"
+ "e_hull_dft": -0.0059,
+ "status": "pass",
+ "rescored": {
+  "at": 1797422148.3561265,
+  "was_status": "pass",
+  "was_e_hull_dft": -0.0058,
+  "why": "exact reaction fractions (rounded fractions bug, fixed 2026-12-16)"
+ }
 }

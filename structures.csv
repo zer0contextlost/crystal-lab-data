@@ -40,7 +40,7 @@ id,created,origin,formula,spacegroup,natoms,ml_verdict,e_form_eV_atom,novelty,ca
 39,2026-09-23T01:04:28Z,autopilot,RbP2,P6/mmm,3,plausible,-0.1852,known,False,,,,
 40,2026-09-23T01:05:03Z,autopilot,Be2BiWS3,P1,7,plausible,-0.3211,new composition,True,done,0.7398,,
 41,2026-09-23T01:05:46Z,autopilot,Ba2Cr2S3,Pmm2,7,rock solid,-0.8632,new composition,True,done,0.7792,,
-42,2026-09-23T01:06:25Z,autopilot,LaNd2(GeRh)4,Immm,22,rock solid,-0.9269,new composition,True,done,0.0015,pass,0.0173
+42,2026-09-23T01:06:25Z,autopilot,LaNd2(GeRh)4,Immm,22,rock solid,-0.9269,new composition,True,done,0.0015,pass,0.0075
 43,2026-09-23T01:06:56Z,autopilot,La5NdSm4,C2/m,20,borderline,-0.0037,skipped,False,,,,
 44,2026-09-23T01:07:22Z,autopilot,K2CuAs5,P4/mmm,8,borderline,0.039,skipped,False,,,,
 45,2026-09-23T01:07:55Z,autopilot,Ba3(Al2In)2,C2/m,18,plausible,-0.273,new composition,True,done,0.0509,,
@@ -1499,7 +1499,7 @@ id,created,origin,formula,spacegroup,natoms,ml_verdict,e_form_eV_atom,novelty,ca
 1498,2026-09-23T22:23:10Z,autopilot,NaV2H3,P2_1/m,12,borderline,-0.0391,skipped,False,,,,
 1499,2026-09-23T22:23:42Z,autopilot,CsTl2Cd,R-3m,12,borderline,-0.0684,skipped,False,,,,
 1500,2026-09-23T22:24:13Z,autopilot,LaAl2Ga,R-3m,12,plausible,-0.3634,known composition,False,,,,
-1501,2026-09-23T22:24:46Z,autopilot,Mg3Ni3GeP2,P-62m,9,rock solid,-0.5753,known composition,False,,,fail,0.1004
+1501,2026-09-23T22:24:46Z,autopilot,Mg3Ni3GeP2,P-62m,9,rock solid,-0.5753,known composition,False,,,pass,0.0226
 1502,2026-09-23T22:25:30Z,autopilot,ScV2O4,C2/m,14,rock solid,-2.0258,known composition,False,,,,
 1503,2026-09-23T22:25:55Z,autopilot,TiSb4,Pm-3m,5,unstable,0.3006,skipped,False,,,,
 1504,2026-09-23T22:26:32Z,autopilot,Ba8TlIn2,Immm,22,plausible,-0.1986,known,False,,,,
@@ -3574,7 +3574,7 @@ id,created,origin,formula,spacegroup,natoms,ml_verdict,e_form_eV_atom,novelty,ca
 3573,2026-10-13T13:43:34Z,autopilot,Zn2Ni2C,P4/mmm,5,unstable,0.1262,skipped,False,,,,
 3574,2026-10-13T13:53:44Z,autopilot,BaLi2Mg,Immm,8,borderline,0.0391,skipped,False,,,,
 3575,2026-10-13T14:04:01Z,autopilot,Cs(SrSb)2,I4/mmm,10,rock solid,-0.7192,known,False,,,,
-3576,2026-10-13T14:14:20Z,autopilot,LaCe2Mg3Tl2Cd,Amm2,18,plausible,-0.251,new composition,True,done,0.0102,pass,-0.0058
+3576,2026-10-13T14:14:20Z,autopilot,LaCe2Mg3Tl2Cd,Amm2,18,plausible,-0.251,new composition,True,done,0.0102,pass,-0.0059
 3577,2026-10-13T14:34:53Z,autopilot,AuI2,P6/mmm,3,unstable,0.1561,skipped,False,,,,
 3578,2026-10-13T14:45:28Z,autopilot,Sc3(NiBr)2,C2/m,7,unstable,1.3262,skipped,False,,,,
 3579,2026-10-13T14:55:42Z,autopilot,Li2CaH6,Fm-3m,36,unstable,0.3593,skipped,False,,,,
@@ -4601,7 +4601,7 @@ id,created,origin,formula,spacegroup,natoms,ml_verdict,e_form_eV_atom,novelty,ca
 4600,2026-10-23T18:02:57Z,autopilot,Sc3P4,P6mm,7,borderline,0.0494,skipped,False,,,,
 4601,2026-10-23T18:13:11Z,autopilot,Li8GaAu2,Immm,22,plausible,-0.3406,known composition,False,,,,
 4602,2026-10-23T18:23:38Z,autopilot,K3S5,P4/mmm,8,rock solid,-0.89,known composition,False,,,,
-4603,2026-10-23T18:33:50Z,autopilot,SrMg2AlGa,I4mm,10,plausible,-0.2465,new composition,True,done,0.0062,pass,0.0164
+4603,2026-10-23T18:33:50Z,autopilot,SrMg2AlGa,I4mm,10,plausible,-0.2465,new composition,True,done,0.0062,pass,0.0104
 4604,2026-10-23T18:44:17Z,autopilot,Zr2Co2Pt3C,Amm2,16,plausible,-0.3355,new composition,True,done,0.3985,,
 4605,2026-10-23T18:54:30Z,autopilot,MnAl3S5,P6/mmm,9,rock solid,-0.8103,new composition,True,done,0.477,,
 4606,2026-10-23T19:05:00Z,autopilot,Rb3F5,Cmmm,16,rock solid,-2.3477,known composition,False,,,,
@@ -5917,7 +5917,7 @@ id,created,origin,formula,spacegroup,natoms,ml_verdict,e_form_eV_atom,novelty,ca
 5916,2026-11-14T17:40:16Z,autopilot,Hg5Pt7,Pmm2,12,unstable,0.2214,skipped,False,,,,
 5917,2026-11-14T17:55:53Z,autopilot,Zr6Ga7,P6mm,13,unstable,0.7482,skipped,False,,,,
 5918,2026-11-14T18:09:43Z,autopilot,Ba3AsI2,Immm,12,rock solid,-1.5415,known,False,,,,
-5919,2026-11-14T18:34:43Z,autopilot,Sc10Si6Se,P-31m,17,rock solid,-0.8851,new composition,True,done,0.0109,fail,0.0257
+5919,2026-11-14T18:34:43Z,autopilot,Sc10Si6Se,P-31m,17,rock solid,-0.8851,new composition,True,done,0.0109,pass,0.0226
 5920,2026-11-14T18:44:55Z,autopilot,Mg4TiIr,P4/mmm,6,borderline,-0.0755,skipped,False,,,,
 5921,2026-11-14T18:55:14Z,autopilot,AlCu5Pd6,P2/m,12,plausible,-0.3236,known,False,,,,
 5922,2026-11-14T19:56:00Z,autopilot,Y3Mg3Tl2Ag,P-62m,9,plausible,-0.3575,known,False,,,,
@@ -6207,7 +6207,7 @@ id,created,origin,formula,spacegroup,natoms,ml_verdict,e_form_eV_atom,novelty,ca
 6206,2026-11-24T01:52:38Z,autopilot,BaAgC4,P4/mmm,6,unstable,0.9072,skipped,False,,,,
 6207,2026-11-24T02:11:04Z,autopilot,Be3CrN4,P-42m,8,plausible,-0.4589,new composition,True,done,0.3871,,
 6208,2026-11-24T02:24:46Z,autopilot,Sc3Pd4,I4/mmm,14,rock solid,-0.7378,known composition,False,,,,
-6209,2026-11-24T02:40:49Z,autopilot,LaCe(Zn2Si)3,P-6,11,plausible,-0.3974,new composition,True,done,0.0148,pass,-0.4519
+6209,2026-11-24T02:40:49Z,autopilot,LaCe(Zn2Si)3,P-6,11,plausible,-0.3974,new composition,True,done,0.0148,pass,0.0112
 6210,2026-11-24T03:11:08Z,autopilot,RbAsH8,P2_1/c,20,unstable,0.097,skipped,False,,,,
 6211,2026-11-24T03:26:52Z,autopilot,Zn(NiCl3)2,C2/m,18,rock solid,-0.8867,known composition,False,,,,
 6212,2026-11-24T03:54:30Z,autopilot,CeIn(Te2Pd)2,P2/m,8,rock solid,-0.5178,new composition,True,done,0.2229,,
@@ -6726,7 +6726,7 @@ id,created,origin,formula,spacegroup,natoms,ml_verdict,e_form_eV_atom,novelty,ca
 6725,2026-12-12T01:22:25Z,autopilot,Zr2Zn3P5,P1,10,rock solid,-0.5459,new composition,True,done,0.2102,,
 6726,2026-12-12T02:07:41Z,autopilot,Na8BiO2,Immm,22,rock solid,-0.7739,new composition,True,done,0.0781,,
 6727,2026-12-12T03:40:53Z,autopilot,La5TeO4,P-1,10,falls apart,-2.4895,skipped,False,,,,
-6728,2026-12-12T04:44:01Z,autopilot,Li4CdIn15,P4/mmm,20,plausible,-0.1108,new composition,True,done,0.0104,fail,0.1475
+6728,2026-12-12T04:44:01Z,autopilot,Li4CdIn15,P4/mmm,20,plausible,-0.1108,new composition,True,done,0.0104,pass,0.0024
 6729,2026-12-12T05:21:17Z,autopilot,Ce2BeAu2,Pbam,10,plausible,-0.293,new composition,True,done,0.2317,,
 6730,2026-12-12T06:29:58Z,autopilot,Hf(AgS)4,Pm,9,rock solid,-0.6085,known composition,False,,,,
 6731,2026-12-12T15:13:27Z,autopilot,Ce3(CuC)4,P-1,11,unstable,0.1879,skipped,False,,,,
@@ -6770,7 +6770,7 @@ id,created,origin,formula,spacegroup,natoms,ml_verdict,e_form_eV_atom,novelty,ca
 6769,2026-12-14T14:11:55Z,autopilot,MoPt4W,Pmmm,6,plausible,-0.3551,known,False,,,,
 6770,2026-12-14T14:33:16Z,autopilot,BaGe2Pd5,P4/mmm,8,plausible,-0.3762,known composition,False,,,,
 6771,2026-12-14T15:15:11Z,autopilot,Ta2Cr2Si3,P-1,7,plausible,-0.101,new composition,True,done,0.37,,
-6772,2026-12-14T16:18:12Z,autopilot,La2Ce(GeAu)4,Immm,22,rock solid,-0.7156,new composition,True,done,0.0132,queued,
+6772,2026-12-14T16:18:12Z,autopilot,La2Ce(GeAu)4,Immm,22,rock solid,-0.7156,new composition,True,done,0.0132,pass,0.0104
 6773,2026-12-14T16:50:09Z,autopilot,Na2V2Si5,Pmmm,9,unstable,0.251,skipped,False,,,,
 6774,2026-12-14T18:14:23Z,autopilot,Na2W3N5,P2/m,10,plausible,-0.2639,new composition,True,done,0.183,,
 6775,2026-12-14T18:38:53Z,autopilot,Sc3B2,Cmmm,10,rock solid,-0.7573,known composition,False,,,,
@@ -6794,3 +6794,22 @@ id,created,origin,formula,spacegroup,natoms,ml_verdict,e_form_eV_atom,novelty,ca
 6793,2026-12-15T12:38:46Z,autopilot,Cs2HfAs3,Cm,12,unstable,0.181,skipped,False,,,,
 6794,2026-12-15T12:59:20Z,autopilot,Ca2Co3Se8,P4/mmm,13,plausible,-0.2742,new composition,True,pending,,,
 6795,2026-12-15T15:15:58Z,autopilot,Ca7Rh5,P6mm,12,unstable,0.4281,skipped,False,,,,
+6796,2026-12-15T15:44:38Z,autopilot,RbSc5O8,P2/m,14,rock solid,-3.3274,new composition,True,done,0.1364,,
+6797,2026-12-15T17:05:55Z,autopilot,SrLiMgAg3,Cmcm,24,plausible,-0.133,new composition,True,pending,,,
+6798,2026-12-15T17:29:00Z,autopilot,LiY4PdRh2,R-3m,24,rock solid,-0.6772,new composition,True,running,,,
+6799,2026-12-15T18:07:47Z,autopilot,CeBeBr5,P1,7,unstable,3.7858,skipped,False,,,,
+6800,2026-12-15T20:23:28Z,autopilot,Zr2Fe2CoB4,Pm,9,rock solid,-0.7872,new composition,True,done,0.3085,,
+6801,2026-12-15T21:05:15Z,autopilot,TaAg(PO4)2,P-3m1,12,rock solid,-2.3087,known composition,False,,,,
+6802,2026-12-15T21:22:34Z,autopilot,CeCdCo2,P4/mmm,4,borderline,0.0376,skipped,False,,,,
+6803,2026-12-15T21:55:59Z,autopilot,Sr(H4O)2,P-1,11,rock solid,-0.6461,known composition,False,,,,
+6804,2026-12-15T22:17:05Z,autopilot,Ba3Mg2(InAg2)2,P-3m1,11,plausible,-0.2204,new composition,True,pending,,,
+6805,2026-12-15T23:51:37Z,autopilot,Sr5Ir2,C2/m,14,borderline,-0.0509,skipped,False,,,,
+6806,2026-12-16T01:08:19Z,autopilot,Zr(InN)3,Pm,7,borderline,0.0022,skipped,False,,,,
+6807,2026-12-16T01:42:54Z,autopilot,ZrB3,Pm-3m,4,plausible,-0.312,known composition,False,,,,
+6808,2026-12-16T02:02:50Z,autopilot,LiCa15,P-6m2,16,borderline,0.0186,skipped,False,,,,
+6809,2026-12-16T02:28:31Z,autopilot,Ga2Fe3B2,Cmmm,7,plausible,-0.2746,new composition,True,pending,,,
+6810,2026-12-16T02:50:47Z,autopilot,BaCaAlSn,Imm2,8,plausible,-0.364,new composition,True,pending,,,
+6811,2026-12-16T04:00:55Z,autopilot,Zr3Ni3P4,Amm2,20,rock solid,-0.6624,new composition,True,pending,,,
+6812,2026-12-16T04:41:27Z,autopilot,Sr2In6Ga,P-3m1,9,plausible,-0.3141,new composition,True,done,0.0297,,
+6813,2026-12-16T05:03:12Z,autopilot,Te8Ir9,P31m,17,unstable,0.4979,skipped,False,,,,
+6814,2026-12-16T06:37:28Z,autopilot,K2BeSn,Immm,8,unstable,0.0686,skipped,False,,,,

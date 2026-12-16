@@ -1,0 +1,20 @@
+{
+ "lab_id": 6772,
+ "formula": "La2Ce(GeAu)4",
+ "name": "Germanaurite",
+ "mace_e_hull": 0.013163204739583989,
+ "finished": 1797403439.8327994,
+ "vs": {
+  "LaGeAu": 0.2727,
+  "La(GeAu)2": 0.4545,
+  "CeGeAu": 0.2727
+ },
+ "e_hull_dft": 0.0104,
+ "status": "pass",
+ "rescored": {
+  "at": 1797422148.6646264,
+  "was_status": "pass",
+  "was_e_hull_dft": -0.4043,
+  "why": "exact reaction fractions (rounded fractions bug, fixed 2026-12-16)"
+ }
+}

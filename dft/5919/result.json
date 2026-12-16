@@ -9,6 +9,12 @@
   "Sc5Si3": 0.7059,
   "ScSi": 0.0588
  },
- "e_hull_dft": 0.0257,
- "status": "fail"
+ "e_hull_dft": 0.0226,
+ "status": "pass",
+ "rescored": {
+  "at": 1797422148.5278711,
+  "was_status": "fail",
+  "was_e_hull_dft": 0.0257,
+  "why": "exact reaction fractions (rounded fractions bug, fixed 2026-12-16)"
+ }
 }

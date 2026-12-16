@@ -10,6 +10,12 @@
   "NiGe": 0.0654,
   "MgNi2P": 0.4183
  },
- "e_hull_dft": 0.1004,
- "status": "fail"
+ "e_hull_dft": 0.0226,
+ "status": "pass",
+ "rescored": {
+  "at": 1797422148.313065,
+  "was_status": "fail",
+  "was_e_hull_dft": 0.1004,
+  "why": "exact reaction fractions (rounded fractions bug, fixed 2026-12-16)"
+ }
 }

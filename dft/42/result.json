@@ -8,6 +8,12 @@
   "Nd3(GeRh)4": 0.6667,
   "La3(GeRh)4": 0.3333
  },
- "e_hull_dft": 0.0173,
- "status": "pass"
+ "e_hull_dft": 0.0075,
+ "status": "pass",
+ "rescored": {
+  "at": 1797422148.4376063,
+  "was_status": "pass",
+  "was_e_hull_dft": 0.0173,
+  "why": "exact reaction fractions (rounded fractions bug, fixed 2026-12-16)"
+ }
 }

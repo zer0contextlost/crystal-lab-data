@@ -10,6 +10,12 @@
   "Sr(MgGa)2": 0.3583,
   "Sr5Al9": 0.1348
  },
- "e_hull_dft": 0.0164,
- "status": "pass"
+ "e_hull_dft": 0.0104,
+ "status": "pass",
+ "rescored": {
+  "at": 1797422148.472182,
+  "was_status": "pass",
+  "was_e_hull_dft": 0.0164,
+  "why": "exact reaction fractions (rounded fractions bug, fixed 2026-12-16)"
+ }
 }
