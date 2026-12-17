@@ -1,0 +1,10 @@
+{
+ "natoms": 22,
+ "magnetic": null,
+ "magnetism_note": "not tested (no Fe/Co/Ni/Mn/Cr; treated as non-magnetic)",
+ "fermi_eV": 14.000828400230738,
+ "metal": true,
+ "pbe_gap_eV": 0.0,
+ "dos_at_EF_states_eV_atom": 1.5333,
+ "hours": 14.81
+}
