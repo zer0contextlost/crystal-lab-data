@@ -1,0 +1,32 @@
+{
+ "formula": "CuLi2RhSc2Sn2",
+ "spacegroup": "P-4m2 (115)",
+ "supercell": [
+  2,
+  2,
+  2
+ ],
+ "supercell_atoms": 64,
+ "displacements": 12,
+ "min_freq_THz": 0.0,
+ "min_freq_q": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "imaginary_modes_on_mesh": 0,
+ "mesh": [
+  10,
+  10,
+  10
+ ],
+ "gamma_acoustic_THz": [
+  -0.0,
+  0.0,
+  0.0
+ ],
+ "max_freq_THz": 11.73,
+ "status": "stable",
+ "hours": 112.39,
+ "finished": 1797586459.297877
+}
